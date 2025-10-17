@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookshelf App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>📚 Bookshelf App</h1>
+  </header>
+  <main>
+    <section class="book-input">
+      <h2>Tambah / Edit Buku</h2>
+      <form id="bookForm">
+        <input type="hidden" id="editingBookId" />
+        <div class="form-group">
+          <label for="inputBookTitle">Judul</label>
+          <input id="inputBookTitle" type="text" required />
+        </div>
+        <div class="form-group">
+          <label for="inputBookAuthor">Penulis</label>
+          <input id="inputBookAuthor" type="text" required />
+        </div>
+        <div class="form-group">
+          <label for="inputBookYear">Tahun</label>
+          <input id="inputBookYear" type="number" required />
+        </div>
+        <div class="form-group checkbox">
+          <label for="inputBookIsComplete">Selesai dibaca</label>
+          <input id="inputBookIsComplete" type="checkbox" />
+        </div>
+        <button type="submit" id="bookSubmit">Simpan Buku</button>
+      </form>
+    </section>
+
+    <section class="search-section">
+      <h2>Cari Buku</h2>
+      <input type="text" id="searchBookTitle" placeholder="Ketik judul buku..." />
+    </section>
+
+    <section class="book-shelf">
+      <h2>Belum Selesai Dibaca</h2>
+      <div id="incompleteBookshelfList" class="book-list"></div>
+    </section>
+
+    <section class="book-shelf">
+      <h2>Selesai Dibaca</h2>
+      <div id="completeBookshelfList" class="book-list"></div>
+    </section>
+  </main>
+  <footer><p>Bookshelf App © 2025</p></footer>
+  <div id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
